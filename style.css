@@ -1,0 +1,23 @@
+body {
+     Margin: 20px;
+    
+}
+
+.card {
+    background: #FFCC66;
+   border-bottom:5px solid #FFCC00;
+    color: #2b2839;
+    padding: 20px;
+    display: flex;
+   font-style: italic;
+   justify-content: space-around;
+   font-family: verdana, geneva, tahoma, sans-serif;
+   text-align: center;
+    width: 400px;
+    margin: 0 auto;  
+}
+.img {
+    
+   margin-right: 15px;
+    width: 100px;
+}
